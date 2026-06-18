@@ -1,0 +1,7 @@
+0.7
+2020.2
+May 22 2025
+00:13:55
+C:/Users/aditi/ALU/ALU.sim/sim_1/behav/xsim/glbl.v,1741209010,verilog,,,,glbl,,,,,,,,
+C:/Users/aditi/ALU/ALU.srcs/sim_1/new/uut.v,1781789391,verilog,,,,uut,,,../../../../../../../XilinxVivado/2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Users/aditi/ALU/ALU.srcs/sources_1/new/alu.v,1781788877,verilog,,C:/Users/aditi/ALU/ALU.srcs/sim_1/new/uut.v,,alu,,,../../../../../../../XilinxVivado/2025.1/Vivado/data/rsb/busdef,,,,,
