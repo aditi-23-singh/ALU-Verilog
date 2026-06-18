@@ -1,0 +1,18 @@
+@"
+# Vivado
+*.jou
+*.log
+*.str
+*.pb
+*.wdb
+*.wcfg
+
+.cache/
+.hw/
+.ip_user_files/
+.sim/
+.runs/
+
+# Simulation
+xsim.dir/
+*.vcd
