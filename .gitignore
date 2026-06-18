@@ -1,4 +1,11 @@
+# Vivado generated directories
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.runs/
 
+# Vivado generated files
 *.jou
 *.log
 *.str
@@ -6,12 +13,9 @@
 *.wdb
 *.wcfg
 
-.cache/
-.hw/
-.ip_user_files/
-.sim/
-.runs/
-
 # Simulation
 xsim.dir/
 *.vcd
+
+# VS Code
+.vscode/
